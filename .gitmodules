@@ -1,0 +1,9 @@
+[submodule "Reduce_function"]
+	path = Reduce_function
+	url = https://github.com/Prateek-004/Reduce_function.git
+[submodule "Filter_function"]
+	path = Filter_function
+	url = https://github.com/Prateek-004/Filter_function.git
+[submodule "Functions"]
+	path = Functions
+	url = https://github.com/Prateek-004/Functions.git
